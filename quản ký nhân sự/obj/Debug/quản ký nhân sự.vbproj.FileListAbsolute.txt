@@ -1,0 +1,19 @@
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\obj\Debug\quản ký nhân sự.vbproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\obj\Debug\quản_ký_nhân_sự.hồ_sơ_nhân_viên.resources
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\obj\Debug\quản_ký_nhân_sự.hợp_đồng.resources
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\obj\Debug\quản_ký_nhân_sự.menu.resources
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\obj\Debug\quản_ký_nhân_sự.phòng_ban.resources
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\obj\Debug\quản_ký_nhân_sự.tài_khoản.resources
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\obj\Debug\quản_ký_nhân_sự.frmdangnhap.resources
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\obj\Debug\quản_ký_nhân_sự.Resources.resources
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\obj\Debug\quản ký nhân sự.vbproj.GenerateResource.cache
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\obj\Debug\quản ký nhân sự.vbproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\bin\Debug\quản ký nhân sự.exe.config
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\bin\Debug\quản ký nhân sự.exe
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\bin\Debug\quản ký nhân sự.pdb
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\bin\Debug\quản ký nhân sự.xml
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\obj\Debug\quản ký nhân sự.exe
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\obj\Debug\quản ký nhân sự.xml
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\obj\Debug\quản ký nhân sự.pdb
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\obj\Debug\quản ký nhân sự.exe.config
+C:\Users\Admin\OneDrive\Desktop\quản lý nhân sự\quản ký nhân sự\quản ký nhân sự\obj\Debug\quản_ký_nhân_sự.chức_vụ.resources
